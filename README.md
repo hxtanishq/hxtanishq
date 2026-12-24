@@ -16,7 +16,9 @@ I'm an AI automation engineer and developer in Pune, India. I take the orders, l
 
 - **[500,000 documents at $0.015 to $0.15 a page](https://hxtanishq.github.io/projects/document-pipeline/)**. Easy pages go to free tools, hard ones to paid reading, and unsure ones to a person. I designed the pipeline and led the team of 15 that built it.
 - **[Print orders that move themselves](https://hxtanishq.github.io/projects/print-order-automation/)**. One order creates its invoice and job ticket, finds its vendor and is tracked to shipping. Built in n8n for a print company in Toronto, by a team I led.
+- **[Reading tax documents without losing text](https://hxtanishq.github.io/projects/tax-document-reader/)**. An AI platform for tax advisors gave wrong answers because tables reached the model as loose numbers. I built the shared reading library that keeps tables intact and sends only unreadable pages to paid recognition.
 - **[A WordPress website for a Minnesota attorney](https://hxtanishq.github.io/projects/attorney-website/)**. Intake forms, online booking, new hosting, working email and spam protection for a law practice.
+- **[A full set of client reports in about three minutes](https://hxtanishq.github.io/projects/report-automation/)**. Analysts built each set by hand from around 150 files. One Power Automate flow now repairs the files and fills the firm's own Word and Excel templates.
 
 Smaller projects: a WhatsApp and Telegram sales assistant for a watch business in Dubai, and a support chatbot that answers in text or in a custom voice.
 
